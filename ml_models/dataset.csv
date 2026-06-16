@@ -1,0 +1,501 @@
+age,income,occupation,education,category,disability,scheme
+65,64592,farmer,illiterate,SC,no,PM-KISAN
+67,59256,retired,illiterate,General,no,Pension Scheme
+26,75302,student,diploma,General,no,Scholarship Scheme
+20,68657,worker,school,OBC,no,Skill Development Scheme
+63,105181,homemaker,school,ST,yes,Disability Assistance Scheme
+39,122926,self_employed,school,ST,no,Self Employment Scheme
+42,66421,homemaker,illiterate,OBC,no,Women Welfare Scheme
+90,130072,homemaker,illiterate,General,no,Senior Citizen Welfare Scheme
+31,97052,farmer,school,SC,no,PM-KISAN
+85,35695,worker,illiterate,ST,no,Pension Scheme
+18,92357,student,ug,SC,no,Scholarship Scheme
+36,65203,laborer,school,General,no,Skill Development Scheme
+60,49871,retired,illiterate,OBC,yes,Disability Assistance Scheme
+48,76476,unemployed,diploma,ST,no,Self Employment Scheme
+44,51319,homemaker,school,SC,no,Women Welfare Scheme
+66,117841,homemaker,illiterate,OBC,yes,Senior Citizen Welfare Scheme
+35,110589,farmer,school,SC,no,PM-KISAN
+80,103000,retired,school,General,no,Pension Scheme
+20,24207,student,ug,ST,no,Scholarship Scheme
+26,48675,worker,diploma,OBC,no,Skill Development Scheme
+59,85435,homemaker,ug,OBC,yes,Disability Assistance Scheme
+29,86603,self_employed,ug,SC,no,Self Employment Scheme
+58,86155,homemaker,diploma,ST,no,Women Welfare Scheme
+71,58746,retired,school,General,yes,Senior Citizen Welfare Scheme
+32,70033,farmer,illiterate,ST,no,PM-KISAN
+79,38326,worker,school,ST,no,Pension Scheme
+25,52953,student,pg,General,no,Scholarship Scheme
+39,134466,worker,diploma,SC,no,Skill Development Scheme
+25,58469,homemaker,school,ST,yes,Disability Assistance Scheme
+21,119045,self_employed,ug,General,no,Self Employment Scheme
+40,140319,homemaker,diploma,OBC,no,Women Welfare Scheme
+64,79009,retired,illiterate,SC,no,Senior Citizen Welfare Scheme
+26,64662,farmer,school,SC,no,PM-KISAN
+67,37592,retired,illiterate,General,no,Pension Scheme
+28,83699,student,diploma,OBC,no,Scholarship Scheme
+22,126474,unemployed,school,SC,no,Skill Development Scheme
+51,99507,homemaker,school,OBC,yes,Disability Assistance Scheme
+43,131714,unemployed,ug,SC,no,Self Employment Scheme
+49,147914,homemaker,diploma,ST,no,Women Welfare Scheme
+63,62493,retired,illiterate,SC,yes,Senior Citizen Welfare Scheme
+62,122603,farmer,illiterate,OBC,no,PM-KISAN
+60,39305,retired,illiterate,General,no,Pension Scheme
+17,63309,student,diploma,OBC,no,Scholarship Scheme
+26,127684,unemployed,school,OBC,no,Skill Development Scheme
+64,94847,laborer,school,ST,yes,Disability Assistance Scheme
+46,156708,self_employed,school,General,no,Self Employment Scheme
+48,76438,homemaker,school,ST,no,Women Welfare Scheme
+74,143224,retired,illiterate,General,no,Senior Citizen Welfare Scheme
+46,154935,farmer,illiterate,OBC,no,PM-KISAN
+66,54931,worker,illiterate,ST,no,Pension Scheme
+19,56509,student,ug,OBC,no,Scholarship Scheme
+20,98082,laborer,school,General,no,Skill Development Scheme
+59,90855,farmer,illiterate,OBC,yes,Disability Assistance Scheme
+26,156539,unemployed,diploma,OBC,no,Self Employment Scheme
+46,148284,homemaker,illiterate,OBC,no,Women Welfare Scheme
+72,30282,homemaker,school,ST,no,Senior Citizen Welfare Scheme
+52,141303,farmer,school,OBC,no,PM-KISAN
+66,68890,retired,illiterate,General,no,Pension Scheme
+28,61104,student,diploma,General,no,Scholarship Scheme
+36,102493,laborer,school,General,no,Skill Development Scheme
+50,30500,worker,illiterate,General,yes,Disability Assistance Scheme
+42,111657,unemployed,school,OBC,no,Self Employment Scheme
+58,107924,homemaker,illiterate,General,no,Women Welfare Scheme
+73,116163,homemaker,school,OBC,no,Senior Citizen Welfare Scheme
+40,84814,farmer,school,OBC,no,PM-KISAN
+81,114607,worker,school,SC,no,Pension Scheme
+29,29508,student,diploma,ST,no,Scholarship Scheme
+37,113792,worker,school,OBC,no,Skill Development Scheme
+50,54760,worker,diploma,General,yes,Disability Assistance Scheme
+49,114037,unemployed,diploma,OBC,no,Self Employment Scheme
+49,139280,homemaker,diploma,SC,no,Women Welfare Scheme
+79,135788,retired,school,General,yes,Senior Citizen Welfare Scheme
+41,65129,farmer,illiterate,OBC,no,PM-KISAN
+68,66930,retired,school,OBC,no,Pension Scheme
+27,54600,student,pg,ST,no,Scholarship Scheme
+26,46658,worker,diploma,SC,no,Skill Development Scheme
+20,20464,self_employed,school,SC,yes,Disability Assistance Scheme
+26,165824,unemployed,ug,General,no,Self Employment Scheme
+28,39862,homemaker,diploma,OBC,no,Women Welfare Scheme
+77,34722,homemaker,illiterate,ST,yes,Senior Citizen Welfare Scheme
+27,90404,farmer,school,General,no,PM-KISAN
+71,57535,retired,illiterate,SC,no,Pension Scheme
+29,93385,student,ug,OBC,no,Scholarship Scheme
+25,61299,worker,diploma,General,no,Skill Development Scheme
+29,116542,self_employed,ug,OBC,yes,Disability Assistance Scheme
+29,91732,self_employed,diploma,General,no,Self Employment Scheme
+51,59154,homemaker,illiterate,ST,no,Women Welfare Scheme
+71,70001,retired,illiterate,General,yes,Senior Citizen Welfare Scheme
+50,93025,farmer,school,General,no,PM-KISAN
+84,66585,worker,school,SC,no,Pension Scheme
+17,35118,student,ug,OBC,no,Scholarship Scheme
+36,74795,worker,school,ST,no,Skill Development Scheme
+40,115491,self_employed,ug,General,yes,Disability Assistance Scheme
+33,99828,unemployed,school,ST,no,Self Employment Scheme
+21,98146,homemaker,diploma,OBC,no,Women Welfare Scheme
+71,86531,retired,school,SC,yes,Senior Citizen Welfare Scheme
+44,116469,farmer,school,ST,no,PM-KISAN
+70,82743,worker,illiterate,OBC,no,Pension Scheme
+23,69695,student,pg,OBC,no,Scholarship Scheme
+37,114593,unemployed,diploma,General,no,Skill Development Scheme
+37,57606,unemployed,ug,SC,yes,Disability Assistance Scheme
+35,165811,unemployed,ug,OBC,no,Self Employment Scheme
+53,92021,homemaker,diploma,OBC,no,Women Welfare Scheme
+81,41114,homemaker,school,General,yes,Senior Citizen Welfare Scheme
+44,79444,farmer,illiterate,OBC,no,PM-KISAN
+60,36057,retired,school,General,no,Pension Scheme
+24,74321,student,pg,OBC,no,Scholarship Scheme
+40,131272,unemployed,diploma,ST,no,Skill Development Scheme
+33,39342,farmer,illiterate,ST,yes,Disability Assistance Scheme
+28,96107,unemployed,school,OBC,no,Self Employment Scheme
+28,89829,homemaker,illiterate,ST,no,Women Welfare Scheme
+81,99616,homemaker,school,ST,no,Senior Citizen Welfare Scheme
+35,147472,farmer,school,ST,no,PM-KISAN
+68,62406,worker,school,OBC,no,Pension Scheme
+21,77654,student,diploma,SC,no,Scholarship Scheme
+25,75614,unemployed,diploma,General,no,Skill Development Scheme
+26,39769,unemployed,ug,OBC,yes,Disability Assistance Scheme
+43,106086,self_employed,diploma,ST,no,Self Employment Scheme
+42,101121,homemaker,school,ST,no,Women Welfare Scheme
+61,57110,homemaker,school,General,no,Senior Citizen Welfare Scheme
+55,50772,farmer,school,SC,no,PM-KISAN
+84,81116,worker,illiterate,ST,no,Pension Scheme
+20,55774,student,ug,ST,no,Scholarship Scheme
+18,90968,unemployed,diploma,OBC,no,Skill Development Scheme
+47,36728,farmer,ug,General,yes,Disability Assistance Scheme
+23,162358,self_employed,diploma,OBC,no,Self Employment Scheme
+24,64099,homemaker,school,SC,no,Women Welfare Scheme
+66,89598,homemaker,school,ST,no,Senior Citizen Welfare Scheme
+51,83065,farmer,illiterate,ST,no,PM-KISAN
+60,100702,retired,school,OBC,no,Pension Scheme
+27,28993,student,pg,General,no,Scholarship Scheme
+18,72411,worker,school,OBC,no,Skill Development Scheme
+33,36544,laborer,illiterate,OBC,yes,Disability Assistance Scheme
+35,117172,unemployed,school,General,no,Self Employment Scheme
+31,70768,homemaker,illiterate,General,no,Women Welfare Scheme
+89,70888,homemaker,school,OBC,yes,Senior Citizen Welfare Scheme
+62,140520,farmer,illiterate,General,no,PM-KISAN
+82,69529,retired,illiterate,SC,no,Pension Scheme
+25,76148,student,pg,SC,no,Scholarship Scheme
+20,106317,laborer,diploma,General,no,Skill Development Scheme
+44,84251,student,ug,SC,yes,Disability Assistance Scheme
+41,170517,self_employed,diploma,OBC,no,Self Employment Scheme
+54,115256,homemaker,school,ST,no,Women Welfare Scheme
+74,87091,homemaker,school,OBC,yes,Senior Citizen Welfare Scheme
+42,165557,farmer,school,OBC,no,PM-KISAN
+84,90910,worker,school,General,no,Pension Scheme
+24,62600,student,diploma,ST,no,Scholarship Scheme
+24,86507,unemployed,diploma,SC,no,Skill Development Scheme
+56,111905,retired,pg,General,yes,Disability Assistance Scheme
+37,100084,self_employed,school,ST,no,Self Employment Scheme
+52,102768,homemaker,illiterate,ST,no,Women Welfare Scheme
+80,123302,homemaker,school,General,yes,Senior Citizen Welfare Scheme
+43,79045,farmer,school,OBC,no,PM-KISAN
+69,117026,worker,school,SC,no,Pension Scheme
+23,92140,student,ug,SC,no,Scholarship Scheme
+40,99473,unemployed,diploma,SC,no,Skill Development Scheme
+32,35814,unemployed,diploma,General,yes,Disability Assistance Scheme
+44,190473,self_employed,school,OBC,no,Self Employment Scheme
+51,66241,homemaker,diploma,SC,no,Women Welfare Scheme
+63,139134,retired,school,OBC,no,Senior Citizen Welfare Scheme
+36,89618,farmer,illiterate,OBC,no,PM-KISAN
+68,35965,retired,school,OBC,no,Pension Scheme
+27,84340,student,diploma,General,no,Scholarship Scheme
+36,77268,unemployed,diploma,ST,no,Skill Development Scheme
+39,44164,farmer,diploma,ST,yes,Disability Assistance Scheme
+24,67129,unemployed,diploma,General,no,Self Employment Scheme
+57,112502,homemaker,diploma,General,no,Women Welfare Scheme
+64,49555,homemaker,illiterate,OBC,yes,Senior Citizen Welfare Scheme
+60,150197,farmer,school,OBC,no,PM-KISAN
+84,98494,worker,school,ST,no,Pension Scheme
+21,97139,student,ug,SC,no,Scholarship Scheme
+36,121399,worker,school,OBC,no,Skill Development Scheme
+58,47659,retired,illiterate,OBC,yes,Disability Assistance Scheme
+28,95564,self_employed,school,General,no,Self Employment Scheme
+47,89048,homemaker,diploma,ST,no,Women Welfare Scheme
+69,34278,retired,school,SC,no,Senior Citizen Welfare Scheme
+29,140096,farmer,illiterate,SC,no,PM-KISAN
+85,111927,retired,school,General,no,Pension Scheme
+25,49466,student,pg,OBC,no,Scholarship Scheme
+26,148348,worker,school,General,no,Skill Development Scheme
+28,60319,retired,ug,General,yes,Disability Assistance Scheme
+35,129715,unemployed,diploma,ST,no,Self Employment Scheme
+49,40543,homemaker,diploma,General,no,Women Welfare Scheme
+88,86626,homemaker,school,General,yes,Senior Citizen Welfare Scheme
+39,176079,farmer,illiterate,SC,no,PM-KISAN
+78,35273,retired,school,ST,no,Pension Scheme
+21,43788,student,pg,ST,no,Scholarship Scheme
+38,146724,unemployed,school,ST,no,Skill Development Scheme
+40,73523,self_employed,diploma,General,yes,Disability Assistance Scheme
+48,92159,unemployed,diploma,ST,no,Self Employment Scheme
+39,116846,homemaker,school,General,no,Women Welfare Scheme
+74,41542,homemaker,school,SC,yes,Senior Citizen Welfare Scheme
+50,163365,farmer,illiterate,ST,no,PM-KISAN
+73,37104,retired,school,ST,no,Pension Scheme
+27,77939,student,diploma,OBC,no,Scholarship Scheme
+26,111987,worker,diploma,ST,no,Skill Development Scheme
+62,83532,student,illiterate,OBC,yes,Disability Assistance Scheme
+43,91517,unemployed,ug,General,no,Self Employment Scheme
+56,83476,homemaker,illiterate,OBC,no,Women Welfare Scheme
+86,149659,retired,school,General,yes,Senior Citizen Welfare Scheme
+56,172244,farmer,school,SC,no,PM-KISAN
+73,93242,worker,illiterate,ST,no,Pension Scheme
+25,38958,student,ug,OBC,no,Scholarship Scheme
+37,106616,laborer,school,General,no,Skill Development Scheme
+35,74387,self_employed,pg,SC,yes,Disability Assistance Scheme
+47,50672,unemployed,ug,SC,no,Self Employment Scheme
+58,106011,homemaker,diploma,ST,no,Women Welfare Scheme
+87,49476,homemaker,school,SC,no,Senior Citizen Welfare Scheme
+60,149991,farmer,school,ST,no,PM-KISAN
+70,54727,retired,school,OBC,no,Pension Scheme
+30,73841,student,diploma,SC,no,Scholarship Scheme
+33,132435,unemployed,diploma,OBC,no,Skill Development Scheme
+49,24852,worker,pg,SC,yes,Disability Assistance Scheme
+48,76309,unemployed,school,ST,no,Self Employment Scheme
+21,124692,homemaker,illiterate,ST,no,Women Welfare Scheme
+87,115823,retired,illiterate,ST,no,Senior Citizen Welfare Scheme
+46,131691,farmer,school,General,no,PM-KISAN
+70,118389,worker,school,ST,no,Pension Scheme
+30,90912,student,diploma,General,no,Scholarship Scheme
+25,122727,laborer,diploma,OBC,no,Skill Development Scheme
+65,31846,homemaker,illiterate,General,yes,Disability Assistance Scheme
+35,93611,unemployed,school,General,no,Self Employment Scheme
+41,134352,homemaker,illiterate,SC,no,Women Welfare Scheme
+71,79131,homemaker,illiterate,OBC,no,Senior Citizen Welfare Scheme
+61,139364,farmer,illiterate,OBC,no,PM-KISAN
+65,40350,worker,illiterate,ST,no,Pension Scheme
+26,38758,student,diploma,ST,no,Scholarship Scheme
+38,73289,unemployed,diploma,General,no,Skill Development Scheme
+69,80981,retired,pg,OBC,yes,Disability Assistance Scheme
+23,165796,unemployed,ug,SC,no,Self Employment Scheme
+48,120480,homemaker,school,ST,no,Women Welfare Scheme
+87,69599,retired,school,ST,yes,Senior Citizen Welfare Scheme
+40,99986,farmer,school,SC,no,PM-KISAN
+82,68696,retired,school,SC,no,Pension Scheme
+17,94177,student,pg,General,no,Scholarship Scheme
+37,137671,unemployed,diploma,OBC,no,Skill Development Scheme
+56,66179,unemployed,school,SC,yes,Disability Assistance Scheme
+42,85855,self_employed,ug,General,no,Self Employment Scheme
+40,133364,homemaker,school,General,no,Women Welfare Scheme
+78,77823,retired,illiterate,SC,no,Senior Citizen Welfare Scheme
+51,73021,farmer,illiterate,OBC,no,PM-KISAN
+85,100701,worker,school,OBC,no,Pension Scheme
+21,83156,student,ug,SC,no,Scholarship Scheme
+21,101385,worker,school,OBC,no,Skill Development Scheme
+61,114924,homemaker,pg,SC,yes,Disability Assistance Scheme
+23,153435,self_employed,diploma,General,no,Self Employment Scheme
+50,78311,homemaker,diploma,SC,no,Women Welfare Scheme
+78,79941,homemaker,illiterate,OBC,no,Senior Citizen Welfare Scheme
+26,131205,farmer,school,OBC,no,PM-KISAN
+80,38285,worker,school,ST,no,Pension Scheme
+18,38320,student,diploma,General,no,Scholarship Scheme
+27,104569,worker,school,OBC,no,Skill Development Scheme
+52,37781,homemaker,ug,SC,yes,Disability Assistance Scheme
+42,191608,unemployed,ug,OBC,no,Self Employment Scheme
+47,115841,homemaker,illiterate,ST,no,Women Welfare Scheme
+79,83492,homemaker,illiterate,SC,yes,Senior Citizen Welfare Scheme
+53,108287,farmer,illiterate,SC,no,PM-KISAN
+63,119873,worker,school,General,no,Pension Scheme
+23,56160,student,diploma,General,no,Scholarship Scheme
+32,52015,laborer,school,General,no,Skill Development Scheme
+21,63713,unemployed,school,OBC,yes,Disability Assistance Scheme
+23,195282,self_employed,ug,OBC,no,Self Employment Scheme
+35,73064,homemaker,illiterate,General,no,Women Welfare Scheme
+68,142513,retired,illiterate,SC,yes,Senior Citizen Welfare Scheme
+32,136646,farmer,illiterate,OBC,no,PM-KISAN
+60,76955,retired,school,General,no,Pension Scheme
+19,54782,student,diploma,OBC,no,Scholarship Scheme
+31,108955,worker,school,ST,no,Skill Development Scheme
+46,67453,student,ug,OBC,yes,Disability Assistance Scheme
+40,61367,unemployed,diploma,General,no,Self Employment Scheme
+24,92781,homemaker,school,ST,no,Women Welfare Scheme
+81,44150,homemaker,school,General,yes,Senior Citizen Welfare Scheme
+45,129730,farmer,illiterate,General,no,PM-KISAN
+64,66046,worker,school,SC,no,Pension Scheme
+24,86263,student,pg,ST,no,Scholarship Scheme
+21,143952,laborer,school,OBC,no,Skill Development Scheme
+45,79186,unemployed,ug,SC,yes,Disability Assistance Scheme
+47,168882,unemployed,diploma,General,no,Self Employment Scheme
+41,85936,homemaker,school,SC,no,Women Welfare Scheme
+71,50006,homemaker,illiterate,General,yes,Senior Citizen Welfare Scheme
+30,106606,farmer,illiterate,SC,no,PM-KISAN
+85,47054,retired,school,General,no,Pension Scheme
+23,66346,student,pg,ST,no,Scholarship Scheme
+19,77700,laborer,diploma,SC,no,Skill Development Scheme
+24,95748,unemployed,school,ST,yes,Disability Assistance Scheme
+28,78368,unemployed,ug,SC,no,Self Employment Scheme
+28,129956,homemaker,school,OBC,no,Women Welfare Scheme
+85,86244,retired,school,General,yes,Senior Citizen Welfare Scheme
+42,142104,farmer,school,SC,no,PM-KISAN
+71,30800,retired,illiterate,ST,no,Pension Scheme
+18,38595,student,pg,General,no,Scholarship Scheme
+20,137794,laborer,school,ST,no,Skill Development Scheme
+44,79460,self_employed,school,SC,yes,Disability Assistance Scheme
+30,135035,self_employed,school,OBC,no,Self Employment Scheme
+31,128885,homemaker,diploma,General,no,Women Welfare Scheme
+81,40693,homemaker,school,ST,no,Senior Citizen Welfare Scheme
+63,107939,farmer,school,SC,no,PM-KISAN
+66,97154,retired,school,ST,no,Pension Scheme
+18,57125,student,pg,ST,no,Scholarship Scheme
+34,127442,unemployed,school,OBC,no,Skill Development Scheme
+43,98554,farmer,illiterate,OBC,yes,Disability Assistance Scheme
+30,105373,self_employed,diploma,SC,no,Self Employment Scheme
+41,45726,homemaker,illiterate,ST,no,Women Welfare Scheme
+83,86446,retired,illiterate,ST,yes,Senior Citizen Welfare Scheme
+57,123233,farmer,school,General,no,PM-KISAN
+72,35544,worker,illiterate,ST,no,Pension Scheme
+18,61033,student,pg,ST,no,Scholarship Scheme
+36,93008,laborer,diploma,SC,no,Skill Development Scheme
+25,73088,farmer,diploma,OBC,yes,Disability Assistance Scheme
+46,170611,unemployed,school,ST,no,Self Employment Scheme
+27,61891,homemaker,school,ST,no,Women Welfare Scheme
+76,40308,homemaker,school,SC,yes,Senior Citizen Welfare Scheme
+46,152120,farmer,illiterate,General,no,PM-KISAN
+76,112998,retired,illiterate,SC,no,Pension Scheme
+22,39358,student,diploma,General,no,Scholarship Scheme
+22,73550,worker,school,OBC,no,Skill Development Scheme
+66,119503,student,school,ST,yes,Disability Assistance Scheme
+35,197779,unemployed,ug,SC,no,Self Employment Scheme
+41,49786,homemaker,school,General,no,Women Welfare Scheme
+75,87961,homemaker,school,General,no,Senior Citizen Welfare Scheme
+57,59724,farmer,school,ST,no,PM-KISAN
+74,34929,retired,school,SC,no,Pension Scheme
+18,31835,student,pg,ST,no,Scholarship Scheme
+32,116064,laborer,school,ST,no,Skill Development Scheme
+69,94928,unemployed,diploma,ST,yes,Disability Assistance Scheme
+37,89547,self_employed,diploma,General,no,Self Employment Scheme
+42,123626,homemaker,illiterate,OBC,no,Women Welfare Scheme
+61,62472,homemaker,school,OBC,no,Senior Citizen Welfare Scheme
+48,170315,farmer,school,ST,no,PM-KISAN
+73,74350,retired,school,General,no,Pension Scheme
+22,32387,student,pg,ST,no,Scholarship Scheme
+27,73029,laborer,school,SC,no,Skill Development Scheme
+23,96380,worker,diploma,SC,yes,Disability Assistance Scheme
+41,152749,self_employed,ug,General,no,Self Employment Scheme
+40,103259,homemaker,school,SC,no,Women Welfare Scheme
+86,46750,retired,school,SC,yes,Senior Citizen Welfare Scheme
+48,90483,farmer,illiterate,OBC,no,PM-KISAN
+70,93736,retired,illiterate,OBC,no,Pension Scheme
+19,30114,student,ug,General,no,Scholarship Scheme
+34,141040,laborer,school,SC,no,Skill Development Scheme
+67,101006,worker,pg,ST,yes,Disability Assistance Scheme
+25,92532,self_employed,ug,OBC,no,Self Employment Scheme
+49,35726,homemaker,school,SC,no,Women Welfare Scheme
+81,124317,retired,school,SC,no,Senior Citizen Welfare Scheme
+39,119993,farmer,illiterate,SC,no,PM-KISAN
+85,91474,retired,school,ST,no,Pension Scheme
+24,56932,student,ug,ST,no,Scholarship Scheme
+23,147071,worker,school,SC,no,Skill Development Scheme
+21,104040,laborer,diploma,General,yes,Disability Assistance Scheme
+43,185242,self_employed,diploma,General,no,Self Employment Scheme
+31,65755,homemaker,school,OBC,no,Women Welfare Scheme
+86,87340,retired,illiterate,ST,no,Senior Citizen Welfare Scheme
+26,104381,farmer,illiterate,ST,no,PM-KISAN
+76,79015,retired,school,General,no,Pension Scheme
+22,49430,student,diploma,SC,no,Scholarship Scheme
+21,149992,laborer,diploma,OBC,no,Skill Development Scheme
+26,25020,retired,ug,OBC,yes,Disability Assistance Scheme
+45,172974,unemployed,ug,General,no,Self Employment Scheme
+26,32490,homemaker,school,OBC,no,Women Welfare Scheme
+86,49597,homemaker,illiterate,SC,yes,Senior Citizen Welfare Scheme
+44,65970,farmer,illiterate,OBC,no,PM-KISAN
+73,113748,worker,illiterate,General,no,Pension Scheme
+30,85513,student,pg,General,no,Scholarship Scheme
+38,107551,laborer,school,OBC,no,Skill Development Scheme
+36,76261,farmer,pg,SC,yes,Disability Assistance Scheme
+28,199596,unemployed,school,General,no,Self Employment Scheme
+54,77265,homemaker,illiterate,General,no,Women Welfare Scheme
+72,144469,homemaker,illiterate,ST,no,Senior Citizen Welfare Scheme
+41,147952,farmer,illiterate,SC,no,PM-KISAN
+85,38855,worker,illiterate,General,no,Pension Scheme
+29,96271,student,pg,SC,no,Scholarship Scheme
+22,45811,unemployed,diploma,OBC,no,Skill Development Scheme
+67,109742,laborer,ug,OBC,yes,Disability Assistance Scheme
+46,85350,self_employed,ug,ST,no,Self Employment Scheme
+23,68462,homemaker,illiterate,General,no,Women Welfare Scheme
+85,56144,retired,school,SC,no,Senior Citizen Welfare Scheme
+59,112049,farmer,school,General,no,PM-KISAN
+84,114790,retired,school,SC,no,Pension Scheme
+30,26265,student,pg,SC,no,Scholarship Scheme
+26,56315,unemployed,diploma,ST,no,Skill Development Scheme
+65,77637,homemaker,diploma,OBC,yes,Disability Assistance Scheme
+36,180422,unemployed,ug,SC,no,Self Employment Scheme
+26,125300,homemaker,school,General,no,Women Welfare Scheme
+73,108964,retired,school,SC,yes,Senior Citizen Welfare Scheme
+30,92981,farmer,school,SC,no,PM-KISAN
+74,108986,worker,illiterate,ST,no,Pension Scheme
+22,78606,student,diploma,SC,no,Scholarship Scheme
+37,97008,unemployed,school,General,no,Skill Development Scheme
+60,103560,homemaker,diploma,OBC,yes,Disability Assistance Scheme
+21,87428,unemployed,school,OBC,no,Self Employment Scheme
+25,60932,homemaker,diploma,SC,no,Women Welfare Scheme
+71,80181,retired,illiterate,ST,no,Senior Citizen Welfare Scheme
+48,108188,farmer,illiterate,OBC,no,PM-KISAN
+76,78096,worker,school,SC,no,Pension Scheme
+20,34869,student,diploma,OBC,no,Scholarship Scheme
+33,107861,unemployed,school,SC,no,Skill Development Scheme
+67,54116,laborer,school,SC,yes,Disability Assistance Scheme
+43,178765,self_employed,school,OBC,no,Self Employment Scheme
+25,89250,homemaker,illiterate,ST,no,Women Welfare Scheme
+62,136235,homemaker,school,General,no,Senior Citizen Welfare Scheme
+44,161589,farmer,illiterate,OBC,no,PM-KISAN
+85,77381,retired,illiterate,OBC,no,Pension Scheme
+29,38202,student,diploma,ST,no,Scholarship Scheme
+18,87303,laborer,diploma,ST,no,Skill Development Scheme
+69,92305,worker,pg,General,yes,Disability Assistance Scheme
+23,131078,unemployed,ug,ST,no,Self Employment Scheme
+54,83843,homemaker,school,General,no,Women Welfare Scheme
+64,71553,retired,school,ST,no,Senior Citizen Welfare Scheme
+33,165075,farmer,illiterate,OBC,no,PM-KISAN
+73,95911,retired,illiterate,OBC,no,Pension Scheme
+21,41581,student,diploma,SC,no,Scholarship Scheme
+40,69552,unemployed,diploma,General,no,Skill Development Scheme
+34,45729,retired,school,SC,yes,Disability Assistance Scheme
+40,189848,self_employed,ug,OBC,no,Self Employment Scheme
+58,106106,homemaker,illiterate,OBC,no,Women Welfare Scheme
+81,111851,homemaker,illiterate,General,yes,Senior Citizen Welfare Scheme
+27,174327,farmer,school,OBC,no,PM-KISAN
+84,104991,worker,illiterate,ST,no,Pension Scheme
+27,91509,student,ug,SC,no,Scholarship Scheme
+33,72096,laborer,diploma,SC,no,Skill Development Scheme
+47,29564,farmer,school,ST,yes,Disability Assistance Scheme
+34,176943,unemployed,school,SC,no,Self Employment Scheme
+59,48830,homemaker,school,SC,no,Women Welfare Scheme
+83,142823,homemaker,school,OBC,no,Senior Citizen Welfare Scheme
+57,123616,farmer,illiterate,SC,no,PM-KISAN
+67,91141,retired,school,ST,no,Pension Scheme
+20,38465,student,diploma,General,no,Scholarship Scheme
+27,90351,laborer,diploma,OBC,no,Skill Development Scheme
+28,62917,self_employed,school,OBC,yes,Disability Assistance Scheme
+36,184932,unemployed,diploma,SC,no,Self Employment Scheme
+52,33037,homemaker,illiterate,ST,no,Women Welfare Scheme
+76,89930,retired,illiterate,SC,yes,Senior Citizen Welfare Scheme
+28,86877,farmer,school,ST,no,PM-KISAN
+69,100345,retired,illiterate,ST,no,Pension Scheme
+19,54664,student,pg,SC,no,Scholarship Scheme
+30,87964,worker,diploma,General,no,Skill Development Scheme
+54,93638,unemployed,diploma,SC,yes,Disability Assistance Scheme
+23,151279,unemployed,ug,SC,no,Self Employment Scheme
+60,119181,homemaker,diploma,General,no,Women Welfare Scheme
+64,42672,homemaker,school,SC,no,Senior Citizen Welfare Scheme
+34,76090,farmer,school,General,no,PM-KISAN
+61,35100,retired,school,ST,no,Pension Scheme
+25,79898,student,diploma,OBC,no,Scholarship Scheme
+28,120356,unemployed,school,ST,no,Skill Development Scheme
+57,116904,retired,pg,SC,yes,Disability Assistance Scheme
+37,183618,unemployed,ug,SC,no,Self Employment Scheme
+51,136921,homemaker,illiterate,SC,no,Women Welfare Scheme
+70,118317,retired,school,SC,yes,Senior Citizen Welfare Scheme
+63,112205,farmer,school,OBC,no,PM-KISAN
+83,36731,worker,illiterate,ST,no,Pension Scheme
+19,51745,student,diploma,General,no,Scholarship Scheme
+24,42482,unemployed,diploma,ST,no,Skill Development Scheme
+27,74127,unemployed,ug,ST,yes,Disability Assistance Scheme
+48,66326,self_employed,ug,OBC,no,Self Employment Scheme
+56,72604,homemaker,diploma,ST,no,Women Welfare Scheme
+76,79391,homemaker,illiterate,ST,no,Senior Citizen Welfare Scheme
+59,96437,farmer,school,ST,no,PM-KISAN
+66,62311,worker,school,OBC,no,Pension Scheme
+21,57880,student,pg,OBC,no,Scholarship Scheme
+40,132404,unemployed,diploma,ST,no,Skill Development Scheme
+40,93464,retired,diploma,General,yes,Disability Assistance Scheme
+39,192394,unemployed,diploma,SC,no,Self Employment Scheme
+30,68070,homemaker,illiterate,SC,no,Women Welfare Scheme
+90,123603,retired,school,ST,no,Senior Citizen Welfare Scheme
+55,78047,farmer,illiterate,SC,no,PM-KISAN
+77,65601,retired,illiterate,OBC,no,Pension Scheme
+20,26653,student,pg,OBC,no,Scholarship Scheme
+38,70518,worker,school,ST,no,Skill Development Scheme
+39,114025,laborer,illiterate,OBC,yes,Disability Assistance Scheme
+21,194271,self_employed,diploma,ST,no,Self Employment Scheme
+51,115267,homemaker,illiterate,SC,no,Women Welfare Scheme
+70,67409,retired,illiterate,OBC,yes,Senior Citizen Welfare Scheme
+36,104773,farmer,illiterate,General,no,PM-KISAN
+72,94930,retired,school,General,no,Pension Scheme
+17,59110,student,pg,General,no,Scholarship Scheme
+28,77298,unemployed,diploma,OBC,no,Skill Development Scheme
+50,81344,retired,school,General,yes,Disability Assistance Scheme
+31,92596,unemployed,ug,SC,no,Self Employment Scheme
+32,31846,homemaker,diploma,SC,no,Women Welfare Scheme
+85,68669,retired,illiterate,ST,no,Senior Citizen Welfare Scheme
+57,92982,farmer,illiterate,ST,no,PM-KISAN
+81,42502,retired,illiterate,ST,no,Pension Scheme
+22,52512,student,diploma,SC,no,Scholarship Scheme
+30,70870,unemployed,diploma,SC,no,Skill Development Scheme
+37,96344,farmer,diploma,SC,yes,Disability Assistance Scheme
+43,111945,self_employed,ug,General,no,Self Employment Scheme
+50,70213,homemaker,illiterate,ST,no,Women Welfare Scheme
+81,95866,homemaker,illiterate,SC,no,Senior Citizen Welfare Scheme
+64,78947,farmer,illiterate,OBC,no,PM-KISAN
+75,50078,worker,school,ST,no,Pension Scheme
+28,91989,student,ug,OBC,no,Scholarship Scheme
+25,129173,laborer,school,ST,no,Skill Development Scheme
+51,112244,self_employed,illiterate,General,yes,Disability Assistance Scheme
+22,193562,self_employed,ug,OBC,no,Self Employment Scheme
+31,73007,homemaker,diploma,ST,no,Women Welfare Scheme
+63,119167,retired,school,General,no,Senior Citizen Welfare Scheme
+28,109432,farmer,illiterate,ST,no,PM-KISAN
+74,103912,retired,school,SC,no,Pension Scheme
+28,22853,student,ug,SC,no,Scholarship Scheme
+18,137754,worker,school,General,no,Skill Development Scheme

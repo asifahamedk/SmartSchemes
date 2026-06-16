@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3>Are you sure you want to delete "{{ scheme.scheme_name }}"?</h3>
+
+<form method="post">
+
+    {% csrf_token %}
+
+    <button class="btn btn-danger">Delete</button>
+
+    <a href="{% url 'scheme_list' %}" class="btn btn-secondary">
+        Cancel
+    </a>
+
+</form>
+
+{% endblock %}

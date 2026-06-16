@@ -1,0 +1,87 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-4">
+
+    <h2>Grievances</h2>
+
+    <a href="{% url 'grievance_create' %}"
+       class="btn btn-primary mb-3">
+        + Submit New Grievance
+    </a>
+
+
+<table class="table table-striped">
+
+    <thead>
+
+        <tr>
+            <th>Beneficiary</th>
+            <th>Subject</th>
+            <th>Status</th>
+            <th>Created</th>
+            <th>Actions</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+    {% for grievance in grievances %}
+
+        <tr>
+
+    <td>{{ grievance.beneficiary.name }}</td>
+
+    <td>{{ grievance.subject }}</td>
+
+    <td>
+        {% if grievance.status == 'Pending' %}
+            <span class="badge bg-warning">Pending</span>
+
+        {% elif grievance.status == 'In Progress' %}
+            <span class="badge bg-primary">In Progress</span>
+
+        {% elif grievance.status == 'Resolved' %}
+            <span class="badge bg-success">Resolved</span>
+
+        {% else %}
+            <span class="badge bg-danger">Rejected</span>
+        {% endif %}
+    </td>
+
+    <td>
+        {{ grievance.created_at|date:"d-m-Y" }}
+    </td>
+
+    <td>
+
+        {% if grievance.status != 'Resolved' and grievance.status != 'Rejected' %}
+        <a href="{% url 'update_status' grievance.id %}"
+           class="btn btn-secondary btn-sm">
+            Next Stage
+        </a>
+        {% endif %}
+
+        <a href="{% url 'grievance_edit' grievance.id %}"
+           class="btn btn-success btn-sm">
+            Edit
+        </a>
+
+        <a href="{% url 'grievance_delete' grievance.id %}"
+           class="btn btn-danger btn-sm">
+            Delete
+        </a>
+
+    </td>
+
+</tr>
+
+    {% endfor %}
+
+    </tbody>
+
+</table>
+
+{% endblock %}
